@@ -1,0 +1,4 @@
+# Model files are stored byte for byte
+polyp/models/best* -text
+polyp/models/best_openvino_model/* -text
+polyp/models/model_info.json -text

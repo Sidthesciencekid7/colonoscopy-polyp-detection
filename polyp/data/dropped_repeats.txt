@@ -1,0 +1,92 @@
+# Left out after splitting: the same scene as an image in another split (scene matcher,
+# score 7 or more, on the finished files, 2026-12-27; all six viewed). The train side is
+# dropped, or the val side for a val/test pair. Also here: images with a readable blue
+# processor banner that cleaning leaves. Format: image ID, tab, reason.
+hyper_bbps-2-3_000def01-69c7-4bab-a06c-8aee2b233b57	same scene as hyper_bbps-2-3_14ea23be-4bf3-4be5-bd1b-729db842edd3 in test_negatives (score 8)
+hyper_bbps-2-3_2e4664a7-75f5-42ea-b8ef-9befeda14822	same scene as hyper_bbps-2-3_94a5f5b4-1a69-4a80-bbd4-9f56e7c643a4 in test_negatives (score 7)
+hyper_bbps-2-3_37d4f22e-1c37-4986-8b55-b0980e781ab4	same scene as hyper_bbps-2-3_025f1afd-aa4a-44a5-a161-173cc348632c in test_negatives (score 7)
+hyper_bbps-2-3_749446f9-b16e-4e6d-a315-e731ccad3e3d	same scene as hyper_bbps-2-3_637b9dc6-2cbc-4057-97a4-273c989c3740 in val (score 8)
+hyper_bbps-2-3_99a2b6bb-cce3-47ff-9b49-e6905ddba08f	same scene as hyper_bbps-2-3_d06afb49-981d-4845-bb98-ea1a0932e3de in test_negatives (score 7)
+hyper_bbps-2-3_0e69158f-c2a1-4b7b-829a-967bc043c2e0	same scene as hyper_bbps-2-3_79adf081-04d9-4860-99e9-174b74f1d5e7 in test_negatives (score 8)
+hyper_cecum_abc7c3ea-5395-4fc4-a357-77341856dfe1	readable processor banner
+kvasir_cju5f26ebcuai0818xlwh6116	readable processor banner
+kvasir_cju5x28nzm7t907558ocq4bt7	readable processor banner
+# Removed after a later audit of package df85fb5f (2026-12-27), applied after splitting:
+# leftover text or cursor blocks, the 6 worst smudges, and possibly raised retroflex tissue
+# (not a clinician's opinion).
+hyper_bbps-0-1_3b7014a8-8f80-40b5-8736-ef214a460eb4	processor cursor block or capture text left in picture
+hyper_cecum_169573d1-3c01-402d-ac1c-f7bdd2b40ced	processor cursor block or capture text left in picture
+hyper_cecum_611ddcb4-d753-47c8-908d-0d1eea2704b6	processor cursor block or capture text left in picture
+hyper_cecum_6e5b0a3d-f556-40c7-a8c0-6782d6ae8bd4	processor cursor block or capture text left in picture
+hyper_cecum_81ac6ac7-c4dd-4f5e-8f78-de3313ea76eb	processor cursor block or capture text left in picture
+hyper_cecum_d5f77de2-0272-4195-8e2b-1d0b980ed41f	processor cursor block or capture text left in picture
+hyper_cecum_f8ffbbcf-54c2-46e4-9e0a-7fac4bee83bf	processor cursor block or capture text left in picture
+hyper_retroflex-rectum_0d7408d9-affb-4847-9ad3-cd942af40923	processor cursor block or capture text left in picture
+hyper_retroflex-rectum_451f2c7c-85a2-404d-96f1-4531960dbc4c	processor cursor block or capture text left in picture
+hyper_retroflex-rectum_605355dd-36f6-4a59-954a-2b5b4b1daa38	processor cursor block or capture text left in picture
+hyper_retroflex-rectum_6d72b627-8aa7-4047-acd9-de683a5281a8	partial processor word or digit left in picture
+hyper_retroflex-rectum_908b9d46-4a99-4a78-b93e-8aa820e653cb	partial processor word or digit left in picture
+hyper_retroflex-rectum_aee30c7d-5fb8-4e0b-a892-665ddc31af9b	processor cursor block or capture text left in picture
+hyper_retroflex-rectum_d098a14c-fef9-4af3-869d-97d5e0bcb4ce	readable partial date (year) left in picture
+kvasir_cju0u2g7pmnux0801vkk47ivj	recommended: text-removal smudge destroys much of the polyp
+kvasir_cju14hjh2ob2o0835ouz3r5aa	processor cursor block or capture text left in picture
+kvasir_cju18849rrsgr0988p90hkygb	partial processor word or digit left in picture
+kvasir_cju18ibp219ub08783i6o98g7	partial processor word or digit left in picture
+kvasir_cju1bm8063nmh07996rsjjemq	processor cursor block or capture text left in picture
+kvasir_cju1csmlc4ht10799b8ymmghg	processor cursor block or capture text left in picture
+kvasir_cju1hhj6mxfp90835n3wofrap	processor cursor block or capture text left in picture
+kvasir_cju2i3hzclw3o0988rrgh911i	processor cursor block or capture text left in picture
+kvasir_cju2nyc5f02m40801ojqbtiea	processor cursor block or capture text left in picture
+kvasir_cju2qz06823a40878ojcz9ccx	processor cursor block or capture text left in picture
+kvasir_cju2syxa93yw40799x2iuwabz	readable partial date (year) left in picture
+kvasir_cju2zrojo9kcd0878ld2epejq	processor cursor block or capture text left in picture
+kvasir_cju31ugmfb3dz0855xtqshki6	processor cursor block or capture text left in picture
+kvasir_cju32gzs6xo8x0993r8tedbpb	recommended: text-removal smudge destroys much of the polyp
+kvasir_cju32pzh9bpw10855q4vaxfhe	processor cursor block or capture text left in picture
+kvasir_cju33w4sdcivk0855x879zht7	processor cursor block or capture text left in picture
+kvasir_cju35740hzm0g0993zl5ic246	partial processor word or digit left in picture
+kvasir_cju3tsh4lfsok0987w6x3a0v1	processor cursor block or capture text left in picture
+kvasir_cju3x2s11ibzi0817kk284k0j	processor cursor block or capture text left in picture
+kvasir_cju3xl264ingx0850rcf0rshj	processor cursor block or capture text left in picture
+kvasir_cju40taxlkrho0987smigg0x0	processor cursor block or capture text left in picture
+kvasir_cju5ca9hcatkc0801jzwe7tfx	processor cursor block or capture text left in picture
+kvasir_cju5ddda9bkkt0850enzwatb1	processor cursor block or capture text left in picture
+kvasir_cju5fi0yxd3ei0801v7u0yudn	processor cursor block or capture text left in picture
+kvasir_cju5gucasds9d0801019axylx	processor cursor block or capture text left in picture
+kvasir_cju5thdbrjp1108715xdfx356	processor cursor block or capture text left in picture
+kvasir_cju5vbo6jldrt0871jf6f1700	processor cursor block or capture text left in picture
+kvasir_cju5vi4nxlc530817uoqm2m7a	processor cursor block or capture text left in picture
+kvasir_cju6uzxk0v83p0801rcwnexdu	recommended: text-removal smudge destroys much of the polyp
+kvasir_cju6vvb8svhed0801jjcquh5e	processor cursor block or capture text left in picture
+kvasir_cju6wuojavt740818b5qcv3iw	processor cursor block or capture text left in picture
+kvasir_cju77bvg0yv4r0987yh60xmjo	processor cursor block or capture text left in picture
+kvasir_cju784jpdzeae0987q5ypq883	processor cursor block or capture text left in picture
+kvasir_cju785htizjzo08017tvlhtg4	processor cursor block or capture text left in picture
+kvasir_cju7adqyj1jcx08712r1ro5gx	readable partial date (year) left in picture
+kvasir_cju7ajnbo1gvm098749rdouk0	processor cursor block or capture text left in picture
+kvasir_cju7atnm31if40817pqclnjer	processor cursor block or capture text left in picture
+kvasir_cju7b9vcs1luz0987ta60j1dy	processor cursor block or capture text left in picture
+kvasir_cju7ctvqn25dy08186g442m1r	processor cursor block or capture text left in picture
+kvasir_cju7dlk532dsh0871zvr6qz0r	processor cursor block or capture text left in picture
+kvasir_cju7f900s2o0k08175gl1giid	recommended: text-removal smudge destroys much of the polyp
+kvasir_cju7frtqu2xa20818wq8r9fzf	processor cursor block or capture text left in picture
+kvasir_cju85je7vlht70817c9jcjwi4	recommended: text-removal smudge destroys much of the polyp
+kvasir_cju890guyoiti098753yg6cdu	processor cursor block or capture text left in picture
+kvasir_cju8914beokbf0850isxpocrk	processor cursor block or capture text left in picture
+kvasir_cju89y9h0puti0818i5yw29e6	recommended: text-removal smudge destroys much of the polyp
+kvasir_cju8aqq8uqmoq0987hphto9gg	processor cursor block or capture text left in picture
+kvasir_cju8bi8q7rlmn0871abc5ch8k	processor cursor block or capture text left in picture
+kvasir_cju8bop5jrsid08716i24fqda	processor cursor block or capture text left in picture
+kvasir_cju8chdlqsu620755azjty1tj	processor cursor block or capture text left in picture
+kvasir_cjyzkpsbjdsjq07211dfi4sru	processor cursor block or capture text left in picture
+kvasir_ck2bxskgxxzfv08386xkqtqdy	processor cursor block or capture text left in picture
+hyper_retroflex-rectum_1571ecb9-7e38-4c58-b45c-baf52fc7b8d1	possible raised tissue
+hyper_retroflex-rectum_1c2b24bf-c353-49c1-b079-079f5ae3b90a	possible raised tissue
+hyper_retroflex-rectum_4a0ebd0b-5b0a-49f8-8244-cd852c936a33	possible raised tissue
+hyper_retroflex-rectum_60391126-f274-4a34-9469-c3fbb8deac30	possible raised tissue
+hyper_retroflex-rectum_9a6ce663-1e5a-484e-b3b2-9587f1322290	possible raised tissue
+hyper_retroflex-rectum_a10afdb0-2ea3-4514-bbc7-edac3e4cc201	possible raised tissue
+hyper_retroflex-rectum_a4afef9e-cda4-4806-9c02-ab696b08fa63	possible raised tissue
+hyper_retroflex-rectum_bc9f6200-d996-4b53-96c8-983001f8c9ac	possible raised tissue
+hyper_retroflex-rectum_c07fcf25-04f6-4ae7-b0bb-1214493599b4	possible raised tissue
+hyper_retroflex-rectum_d7abd156-260b-4f20-b047-a7162a8937bb	possible raised tissue

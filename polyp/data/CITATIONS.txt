@@ -1,0 +1,15 @@
+Datasets used (research and education terms; commercial use needs written permission).
+Cite both in any report, README or presentation that uses them or results based on them.
+
+HyperKvasir (normal images used as negatives)
+Borgli, H., Thambawita, V., Smedsrud, P. H., et al. HyperKvasir, a comprehensive
+multi-class image and video dataset for gastrointestinal endoscopy.
+Scientific Data 7, 283 (2020). https://doi.org/10.1038/s41597-020-00622-y
+Terms: https://github.com/simula/hyper-kvasir
+
+Kvasir-SEG (polyp images and masks)
+Jha, D., Smedsrud, P. H., Riegler, M. A., Halvorsen, P., de Lange, T., Johansen, D.,
+Johansen, H. D. Kvasir-SEG: A segmented polyp dataset.
+International Conference on Multimedia Modeling (2020), 451-462. Springer.
+https://doi.org/10.1007/978-3-030-37734-2_37
+Terms: https://datasets.simula.no/kvasir-seg/

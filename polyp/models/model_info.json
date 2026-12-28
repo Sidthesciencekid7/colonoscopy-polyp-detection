@@ -1,0 +1,1619 @@
+{
+  "smoke_test": false,
+  "disclaimer": "Research prototype exploring decision support. Not a diagnostic tool and not an approved medical device.",
+  "model_licence": "AGPL-3.0 (Ultralytics YOLO11)",
+  "confidence_threshold": 0.35,
+  "imgsz": 640,
+  "class_names": [
+    "polyp"
+  ],
+  "nms_iou": 0.5,
+  "max_det": 100,
+  "threshold_rule": {
+    "split": "validation",
+    "dice_tolerance": 0.01,
+    "max_false_alarms_per_100": null
+  },
+  "sizes": {
+    "640": {
+      "confidence_threshold": 0.35,
+      "validation": {
+        "threshold": 0.35,
+        "mean_dice": 0.9117834810437963,
+        "false_alarms_per_100": 3.278688524590164,
+        "false_detections_per_100": 3.278688524590164,
+        "false_alarms_per_100_by_class": {
+          "bbps-0-1": 0.0,
+          "bbps-2-3": 0.0,
+          "cecum": 6.666666666666667,
+          "ileum": 0.0,
+          "retroflex-rectum": 7.407407407407407
+        },
+        "normal_images_by_class": {
+          "bbps-0-1": 32,
+          "bbps-2-3": 32,
+          "cecum": 30,
+          "ileum": 1,
+          "retroflex-rectum": 27
+        },
+        "dice_by_polyp_size": {
+          "small (under 5%)": {
+            "images": 32,
+            "mean_dice": 0.8614753425127222
+          },
+          "medium (5-20%)": {
+            "images": 69,
+            "mean_dice": 0.9343451168478775
+          },
+          "large (over 20%)": {
+            "images": 40,
+            "mean_dice": 0.9131111701066146
+          }
+        }
+      },
+      "threshold_table": [
+        {
+          "threshold": 0.05,
+          "mean_dice": 0.8901466356279906,
+          "false_alarms_per_100": 8.19672131147541,
+          "false_detections_per_100": 9.01639344262295,
+          "false_alarms_per_100_by_class": {
+            "bbps-0-1": 6.25,
+            "bbps-2-3": 0.0,
+            "cecum": 16.666666666666668,
+            "ileum": 0.0,
+            "retroflex-rectum": 11.11111111111111
+          },
+          "normal_images_by_class": {
+            "bbps-0-1": 32,
+            "bbps-2-3": 32,
+            "cecum": 30,
+            "ileum": 1,
+            "retroflex-rectum": 27
+          },
+          "dice_by_polyp_size": {
+            "small (under 5%)": {
+              "images": 32,
+              "mean_dice": 0.844266598719129
+            },
+            "medium (5-20%)": {
+              "images": 69,
+              "mean_dice": 0.8999297949065853
+            },
+            "large (over 20%)": {
+              "images": 40,
+              "mean_dice": 0.9099747153995039
+            }
+          }
+        },
+        {
+          "threshold": 0.1,
+          "mean_dice": 0.9130998146881854,
+          "false_alarms_per_100": 7.377049180327869,
+          "false_detections_per_100": 8.19672131147541,
+          "false_alarms_per_100_by_class": {
+            "bbps-0-1": 6.25,
+            "bbps-2-3": 0.0,
+            "cecum": 16.666666666666668,
+            "ileum": 0.0,
+            "retroflex-rectum": 7.407407407407407
+          },
+          "normal_images_by_class": {
+            "bbps-0-1": 32,
+            "bbps-2-3": 32,
+            "cecum": 30,
+            "ileum": 1,
+            "retroflex-rectum": 27
+          },
+          "dice_by_polyp_size": {
+            "small (under 5%)": {
+              "images": 32,
+              "mean_dice": 0.8853315519262493
+            },
+            "medium (5-20%)": {
+              "images": 69,
+              "mean_dice": 0.9233092920687592
+            },
+            "large (over 20%)": {
+              "images": 40,
+              "mean_dice": 0.9177030764162444
+            }
+          }
+        },
+        {
+          "threshold": 0.15,
+          "mean_dice": 0.9145383016944172,
+          "false_alarms_per_100": 6.557377049180328,
+          "false_detections_per_100": 6.557377049180328,
+          "false_alarms_per_100_by_class": {
+            "bbps-0-1": 6.25,
+            "bbps-2-3": 0.0,
+            "cecum": 13.333333333333334,
+            "ileum": 0.0,
+            "retroflex-rectum": 7.407407407407407
+          },
+          "normal_images_by_class": {
+            "bbps-0-1": 32,
+            "bbps-2-3": 32,
+            "cecum": 30,
+            "ileum": 1,
+            "retroflex-rectum": 27
+          },
+          "dice_by_polyp_size": {
+            "small (under 5%)": {
+              "images": 32,
+              "mean_dice": 0.8718291552881748
+            },
+            "medium (5-20%)": {
+              "images": 69,
+              "mean_dice": 0.9325107900440791
+            },
+            "large (over 20%)": {
+              "images": 40,
+              "mean_dice": 0.9177030764162444
+            }
+          }
+        },
+        {
+          "threshold": 0.2,
+          "mean_dice": 0.9183890837657946,
+          "false_alarms_per_100": 5.737704918032787,
+          "false_detections_per_100": 5.737704918032787,
+          "false_alarms_per_100_by_class": {
+            "bbps-0-1": 3.125,
+            "bbps-2-3": 0.0,
+            "cecum": 13.333333333333334,
+            "ileum": 0.0,
+            "retroflex-rectum": 7.407407407407407
+          },
+          "normal_images_by_class": {
+            "bbps-0-1": 32,
+            "bbps-2-3": 32,
+            "cecum": 30,
+            "ileum": 1,
+            "retroflex-rectum": 27
+          },
+          "dice_by_polyp_size": {
+            "small (under 5%)": {
+              "images": 32,
+              "mean_dice": 0.8887966839896564
+            },
+            "medium (5-20%)": {
+              "images": 69,
+              "mean_dice": 0.9325107900440791
+            },
+            "large (over 20%)": {
+              "images": 40,
+              "mean_dice": 0.9177030602566646
+            }
+          }
+        },
+        {
+          "threshold": 0.25,
+          "mean_dice": 0.9159272255322741,
+          "false_alarms_per_100": 4.098360655737705,
+          "false_detections_per_100": 4.098360655737705,
+          "false_alarms_per_100_by_class": {
+            "bbps-0-1": 0.0,
+            "bbps-2-3": 0.0,
+            "cecum": 10.0,
+            "ileum": 0.0,
+            "retroflex-rectum": 7.407407407407407
+          },
+          "normal_images_by_class": {
+            "bbps-0-1": 32,
+            "bbps-2-3": 32,
+            "cecum": 30,
+            "ileum": 1,
+            "retroflex-rectum": 27
+          },
+          "dice_by_polyp_size": {
+            "small (under 5%)": {
+              "images": 32,
+              "mean_dice": 0.8887966839896564
+            },
+            "medium (5-20%)": {
+              "images": 69,
+              "mean_dice": 0.9343451168478775
+            },
+            "large (over 20%)": {
+              "images": 40,
+              "mean_dice": 0.9058607962469516
+            }
+          }
+        },
+        {
+          "threshold": 0.3,
+          "mean_dice": 0.9117834810437963,
+          "false_alarms_per_100": 3.278688524590164,
+          "false_detections_per_100": 3.278688524590164,
+          "false_alarms_per_100_by_class": {
+            "bbps-0-1": 0.0,
+            "bbps-2-3": 0.0,
+            "cecum": 6.666666666666667,
+            "ileum": 0.0,
+            "retroflex-rectum": 7.407407407407407
+          },
+          "normal_images_by_class": {
+            "bbps-0-1": 32,
+            "bbps-2-3": 32,
+            "cecum": 30,
+            "ileum": 1,
+            "retroflex-rectum": 27
+          },
+          "dice_by_polyp_size": {
+            "small (under 5%)": {
+              "images": 32,
+              "mean_dice": 0.8614753425127222
+            },
+            "medium (5-20%)": {
+              "images": 69,
+              "mean_dice": 0.9343451168478775
+            },
+            "large (over 20%)": {
+              "images": 40,
+              "mean_dice": 0.9131111701066146
+            }
+          }
+        },
+        {
+          "threshold": 0.35,
+          "mean_dice": 0.9117834810437963,
+          "false_alarms_per_100": 3.278688524590164,
+          "false_detections_per_100": 3.278688524590164,
+          "false_alarms_per_100_by_class": {
+            "bbps-0-1": 0.0,
+            "bbps-2-3": 0.0,
+            "cecum": 6.666666666666667,
+            "ileum": 0.0,
+            "retroflex-rectum": 7.407407407407407
+          },
+          "normal_images_by_class": {
+            "bbps-0-1": 32,
+            "bbps-2-3": 32,
+            "cecum": 30,
+            "ileum": 1,
+            "retroflex-rectum": 27
+          },
+          "dice_by_polyp_size": {
+            "small (under 5%)": {
+              "images": 32,
+              "mean_dice": 0.8614753425127222
+            },
+            "medium (5-20%)": {
+              "images": 69,
+              "mean_dice": 0.9343451168478775
+            },
+            "large (over 20%)": {
+              "images": 40,
+              "mean_dice": 0.9131111701066146
+            }
+          }
+        },
+        {
+          "threshold": 0.4,
+          "mean_dice": 0.9096244582318693,
+          "false_alarms_per_100": 3.278688524590164,
+          "false_detections_per_100": 3.278688524590164,
+          "false_alarms_per_100_by_class": {
+            "bbps-0-1": 0.0,
+            "bbps-2-3": 0.0,
+            "cecum": 6.666666666666667,
+            "ileum": 0.0,
+            "retroflex-rectum": 7.407407407407407
+          },
+          "normal_images_by_class": {
+            "bbps-0-1": 32,
+            "bbps-2-3": 32,
+            "cecum": 30,
+            "ileum": 1,
+            "retroflex-rectum": 27
+          },
+          "dice_by_polyp_size": {
+            "small (under 5%)": {
+              "images": 32,
+              "mean_dice": 0.8614753425127222
+            },
+            "medium (5-20%)": {
+              "images": 69,
+              "mean_dice": 0.9343451168478775
+            },
+            "large (over 20%)": {
+              "images": 40,
+              "mean_dice": 0.9055006146945725
+            }
+          }
+        },
+        {
+          "threshold": 0.45,
+          "mean_dice": 0.8992191327451691,
+          "false_alarms_per_100": 2.459016393442623,
+          "false_detections_per_100": 2.459016393442623,
+          "false_alarms_per_100_by_class": {
+            "bbps-0-1": 0.0,
+            "bbps-2-3": 0.0,
+            "cecum": 3.3333333333333335,
+            "ileum": 0.0,
+            "retroflex-rectum": 7.407407407407407
+          },
+          "normal_images_by_class": {
+            "bbps-0-1": 32,
+            "bbps-2-3": 32,
+            "cecum": 30,
+            "ileum": 1,
+            "retroflex-rectum": 27
+          },
+          "dice_by_polyp_size": {
+            "small (under 5%)": {
+              "images": 32,
+              "mean_dice": 0.8614753425127222
+            },
+            "medium (5-20%)": {
+              "images": 69,
+              "mean_dice": 0.925534047116765
+            },
+            "large (over 20%)": {
+              "images": 40,
+              "mean_dice": 0.8840209376401233
+            }
+          }
+        },
+        {
+          "threshold": 0.5,
+          "mean_dice": 0.8992191327451691,
+          "false_alarms_per_100": 0.819672131147541,
+          "false_detections_per_100": 0.819672131147541,
+          "false_alarms_per_100_by_class": {
+            "bbps-0-1": 0.0,
+            "bbps-2-3": 0.0,
+            "cecum": 3.3333333333333335,
+            "ileum": 0.0,
+            "retroflex-rectum": 0.0
+          },
+          "normal_images_by_class": {
+            "bbps-0-1": 32,
+            "bbps-2-3": 32,
+            "cecum": 30,
+            "ileum": 1,
+            "retroflex-rectum": 27
+          },
+          "dice_by_polyp_size": {
+            "small (under 5%)": {
+              "images": 32,
+              "mean_dice": 0.8614753425127222
+            },
+            "medium (5-20%)": {
+              "images": 69,
+              "mean_dice": 0.925534047116765
+            },
+            "large (over 20%)": {
+              "images": 40,
+              "mean_dice": 0.8840209376401233
+            }
+          }
+        },
+        {
+          "threshold": 0.55,
+          "mean_dice": 0.8931596362929034,
+          "false_alarms_per_100": 0.819672131147541,
+          "false_detections_per_100": 0.819672131147541,
+          "false_alarms_per_100_by_class": {
+            "bbps-0-1": 0.0,
+            "bbps-2-3": 0.0,
+            "cecum": 3.3333333333333335,
+            "ileum": 0.0,
+            "retroflex-rectum": 0.0
+          },
+          "normal_images_by_class": {
+            "bbps-0-1": 32,
+            "bbps-2-3": 32,
+            "cecum": 30,
+            "ileum": 1,
+            "retroflex-rectum": 27
+          },
+          "dice_by_polyp_size": {
+            "small (under 5%)": {
+              "images": 32,
+              "mean_dice": 0.8316780069118153
+            },
+            "medium (5-20%)": {
+              "images": 69,
+              "mean_dice": 0.9269703277001132
+            },
+            "large (over 20%)": {
+              "images": 40,
+              "mean_dice": 0.8840214971203375
+            }
+          }
+        },
+        {
+          "threshold": 0.6,
+          "mean_dice": 0.8607348917009954,
+          "false_alarms_per_100": 0.819672131147541,
+          "false_detections_per_100": 0.819672131147541,
+          "false_alarms_per_100_by_class": {
+            "bbps-0-1": 0.0,
+            "bbps-2-3": 0.0,
+            "cecum": 3.3333333333333335,
+            "ileum": 0.0,
+            "retroflex-rectum": 0.0
+          },
+          "normal_images_by_class": {
+            "bbps-0-1": 32,
+            "bbps-2-3": 32,
+            "cecum": 30,
+            "ileum": 1,
+            "retroflex-rectum": 27
+          },
+          "dice_by_polyp_size": {
+            "small (under 5%)": {
+              "images": 32,
+              "mean_dice": 0.7738751085813363
+            },
+            "medium (5-20%)": {
+              "images": 69,
+              "mean_dice": 0.9202747930345422
+            },
+            "large (over 20%)": {
+              "images": 40,
+              "mean_dice": 0.8275163883963547
+            }
+          }
+        },
+        {
+          "threshold": 0.65,
+          "mean_dice": 0.8519453308678316,
+          "false_alarms_per_100": 0.819672131147541,
+          "false_detections_per_100": 0.819672131147541,
+          "false_alarms_per_100_by_class": {
+            "bbps-0-1": 0.0,
+            "bbps-2-3": 0.0,
+            "cecum": 3.3333333333333335,
+            "ileum": 0.0,
+            "retroflex-rectum": 0.0
+          },
+          "normal_images_by_class": {
+            "bbps-0-1": 32,
+            "bbps-2-3": 32,
+            "cecum": 30,
+            "ileum": 1,
+            "retroflex-rectum": 27
+          },
+          "dice_by_polyp_size": {
+            "small (under 5%)": {
+              "images": 32,
+              "mean_dice": 0.744651825820416
+            },
+            "medium (5-20%)": {
+              "images": 69,
+              "mean_dice": 0.9202747930345422
+            },
+            "large (over 20%)": {
+              "images": 40,
+              "mean_dice": 0.8199118126681887
+            }
+          }
+        },
+        {
+          "threshold": 0.7,
+          "mean_dice": 0.8179733590064014,
+          "false_alarms_per_100": 0.819672131147541,
+          "false_detections_per_100": 0.819672131147541,
+          "false_alarms_per_100_by_class": {
+            "bbps-0-1": 0.0,
+            "bbps-2-3": 0.0,
+            "cecum": 3.3333333333333335,
+            "ileum": 0.0,
+            "retroflex-rectum": 0.0
+          },
+          "normal_images_by_class": {
+            "bbps-0-1": 32,
+            "bbps-2-3": 32,
+            "cecum": 30,
+            "ileum": 1,
+            "retroflex-rectum": 27
+          },
+          "dice_by_polyp_size": {
+            "small (under 5%)": {
+              "images": 32,
+              "mean_dice": 0.6764489488214905
+            },
+            "medium (5-20%)": {
+              "images": 69,
+              "mean_dice": 0.9063109021102502
+            },
+            "large (over 20%)": {
+              "images": 40,
+              "mean_dice": 0.7788106253001911
+            }
+          }
+        },
+        {
+          "threshold": 0.75,
+          "mean_dice": 0.7973508248484449,
+          "false_alarms_per_100": 0.819672131147541,
+          "false_detections_per_100": 0.819672131147541,
+          "false_alarms_per_100_by_class": {
+            "bbps-0-1": 0.0,
+            "bbps-2-3": 0.0,
+            "cecum": 3.3333333333333335,
+            "ileum": 0.0,
+            "retroflex-rectum": 0.0
+          },
+          "normal_images_by_class": {
+            "bbps-0-1": 32,
+            "bbps-2-3": 32,
+            "cecum": 30,
+            "ileum": 1,
+            "retroflex-rectum": 27
+          },
+          "dice_by_polyp_size": {
+            "small (under 5%)": {
+              "images": 32,
+              "mean_dice": 0.6702404611075086
+            },
+            "medium (5-20%)": {
+              "images": 69,
+              "mean_dice": 0.893083373046386
+            },
+            "large (over 20%)": {
+              "images": 40,
+              "mean_dice": 0.7339004701997457
+            }
+          }
+        },
+        {
+          "threshold": 0.8,
+          "mean_dice": 0.7259654335307647,
+          "false_alarms_per_100": 0.0,
+          "false_detections_per_100": 0.0,
+          "false_alarms_per_100_by_class": {
+            "bbps-0-1": 0.0,
+            "bbps-2-3": 0.0,
+            "cecum": 0.0,
+            "ileum": 0.0,
+            "retroflex-rectum": 0.0
+          },
+          "normal_images_by_class": {
+            "bbps-0-1": 32,
+            "bbps-2-3": 32,
+            "cecum": 30,
+            "ileum": 1,
+            "retroflex-rectum": 27
+          },
+          "dice_by_polyp_size": {
+            "small (under 5%)": {
+              "images": 32,
+              "mean_dice": 0.5783615449318708
+            },
+            "medium (5-20%)": {
+              "images": 69,
+              "mean_dice": 0.852660939783973
+            },
+            "large (over 20%)": {
+              "images": 40,
+              "mean_dice": 0.6254987961230952
+            }
+          }
+        },
+        {
+          "threshold": 0.85,
+          "mean_dice": 0.6245392660465353,
+          "false_alarms_per_100": 0.0,
+          "false_detections_per_100": 0.0,
+          "false_alarms_per_100_by_class": {
+            "bbps-0-1": 0.0,
+            "bbps-2-3": 0.0,
+            "cecum": 0.0,
+            "ileum": 0.0,
+            "retroflex-rectum": 0.0
+          },
+          "normal_images_by_class": {
+            "bbps-0-1": 32,
+            "bbps-2-3": 32,
+            "cecum": 30,
+            "ileum": 1,
+            "retroflex-rectum": 27
+          },
+          "dice_by_polyp_size": {
+            "small (under 5%)": {
+              "images": 32,
+              "mean_dice": 0.4189310773184941
+            },
+            "medium (5-20%)": {
+              "images": 69,
+              "mean_dice": 0.7567429778815428
+            },
+            "large (over 20%)": {
+              "images": 40,
+              "mean_dice": 0.5609744141135804
+            }
+          }
+        },
+        {
+          "threshold": 0.9,
+          "mean_dice": 0.4058018819728734,
+          "false_alarms_per_100": 0.0,
+          "false_detections_per_100": 0.0,
+          "false_alarms_per_100_by_class": {
+            "bbps-0-1": 0.0,
+            "bbps-2-3": 0.0,
+            "cecum": 0.0,
+            "ileum": 0.0,
+            "retroflex-rectum": 0.0
+          },
+          "normal_images_by_class": {
+            "bbps-0-1": 32,
+            "bbps-2-3": 32,
+            "cecum": 30,
+            "ileum": 1,
+            "retroflex-rectum": 27
+          },
+          "dice_by_polyp_size": {
+            "small (under 5%)": {
+              "images": 32,
+              "mean_dice": 0.1794343648405266
+            },
+            "medium (5-20%)": {
+              "images": 69,
+              "mean_dice": 0.5921566946674907
+            },
+            "large (over 20%)": {
+              "images": 40,
+              "mean_dice": 0.265433843780536
+            }
+          }
+        },
+        {
+          "threshold": 0.95,
+          "mean_dice": 0.013945784769133723,
+          "false_alarms_per_100": 0.0,
+          "false_detections_per_100": 0.0,
+          "false_alarms_per_100_by_class": {
+            "bbps-0-1": 0.0,
+            "bbps-2-3": 0.0,
+            "cecum": 0.0,
+            "ileum": 0.0,
+            "retroflex-rectum": 0.0
+          },
+          "normal_images_by_class": {
+            "bbps-0-1": 32,
+            "bbps-2-3": 32,
+            "cecum": 30,
+            "ileum": 1,
+            "retroflex-rectum": 27
+          },
+          "dice_by_polyp_size": {
+            "small (under 5%)": {
+              "images": 32,
+              "mean_dice": 0.0
+            },
+            "medium (5-20%)": {
+              "images": 69,
+              "mean_dice": 0.014166809571241681
+            },
+            "large (over 20%)": {
+              "images": 40,
+              "mean_dice": 0.024721144800804475
+            }
+          }
+        }
+      ]
+    },
+    "416": {
+      "confidence_threshold": 0.15,
+      "validation": {
+        "threshold": 0.15,
+        "mean_dice": 0.8988694367523549,
+        "false_alarms_per_100": 3.278688524590164,
+        "false_detections_per_100": 3.278688524590164,
+        "false_alarms_per_100_by_class": {
+          "bbps-0-1": 3.125,
+          "bbps-2-3": 0.0,
+          "cecum": 6.666666666666667,
+          "ileum": 0.0,
+          "retroflex-rectum": 3.7037037037037037
+        },
+        "normal_images_by_class": {
+          "bbps-0-1": 32,
+          "bbps-2-3": 32,
+          "cecum": 30,
+          "ileum": 1,
+          "retroflex-rectum": 27
+        },
+        "dice_by_polyp_size": {
+          "small (under 5%)": {
+            "images": 32,
+            "mean_dice": 0.8059616726441825
+          },
+          "medium (5-20%)": {
+            "images": 69,
+            "mean_dice": 0.9360916486551684
+          },
+          "large (over 20%)": {
+            "images": 40,
+            "mean_dice": 0.9089873325065396
+          }
+        }
+      },
+      "threshold_table": [
+        {
+          "threshold": 0.05,
+          "mean_dice": 0.8742506169325888,
+          "false_alarms_per_100": 7.377049180327869,
+          "false_detections_per_100": 7.377049180327869,
+          "false_alarms_per_100_by_class": {
+            "bbps-0-1": 3.125,
+            "bbps-2-3": 0.0,
+            "cecum": 20.0,
+            "ileum": 0.0,
+            "retroflex-rectum": 7.407407407407407
+          },
+          "normal_images_by_class": {
+            "bbps-0-1": 32,
+            "bbps-2-3": 32,
+            "cecum": 30,
+            "ileum": 1,
+            "retroflex-rectum": 27
+          },
+          "dice_by_polyp_size": {
+            "small (under 5%)": {
+              "images": 32,
+              "mean_dice": 0.7730215182320642
+            },
+            "medium (5-20%)": {
+              "images": 69,
+              "mean_dice": 0.8982064840094534
+            },
+            "large (over 20%)": {
+              "images": 40,
+              "mean_dice": 0.9139100251854171
+            }
+          }
+        },
+        {
+          "threshold": 0.1,
+          "mean_dice": 0.8875730450796032,
+          "false_alarms_per_100": 4.918032786885246,
+          "false_detections_per_100": 4.918032786885246,
+          "false_alarms_per_100_by_class": {
+            "bbps-0-1": 3.125,
+            "bbps-2-3": 0.0,
+            "cecum": 10.0,
+            "ileum": 0.0,
+            "retroflex-rectum": 7.407407407407407
+          },
+          "normal_images_by_class": {
+            "bbps-0-1": 32,
+            "bbps-2-3": 32,
+            "cecum": 30,
+            "ileum": 1,
+            "retroflex-rectum": 27
+          },
+          "dice_by_polyp_size": {
+            "small (under 5%)": {
+              "images": 32,
+              "mean_dice": 0.7746079687785603
+            },
+            "medium (5-20%)": {
+              "images": 69,
+              "mean_dice": 0.9275200636008797
+            },
+            "large (over 20%)": {
+              "images": 40,
+              "mean_dice": 0.9090364991712352
+            }
+          }
+        },
+        {
+          "threshold": 0.15,
+          "mean_dice": 0.8988694367523549,
+          "false_alarms_per_100": 3.278688524590164,
+          "false_detections_per_100": 3.278688524590164,
+          "false_alarms_per_100_by_class": {
+            "bbps-0-1": 3.125,
+            "bbps-2-3": 0.0,
+            "cecum": 6.666666666666667,
+            "ileum": 0.0,
+            "retroflex-rectum": 3.7037037037037037
+          },
+          "normal_images_by_class": {
+            "bbps-0-1": 32,
+            "bbps-2-3": 32,
+            "cecum": 30,
+            "ileum": 1,
+            "retroflex-rectum": 27
+          },
+          "dice_by_polyp_size": {
+            "small (under 5%)": {
+              "images": 32,
+              "mean_dice": 0.8059616726441825
+            },
+            "medium (5-20%)": {
+              "images": 69,
+              "mean_dice": 0.9360916486551684
+            },
+            "large (over 20%)": {
+              "images": 40,
+              "mean_dice": 0.9089873325065396
+            }
+          }
+        },
+        {
+          "threshold": 0.2,
+          "mean_dice": 0.894025073309959,
+          "false_alarms_per_100": 3.278688524590164,
+          "false_detections_per_100": 3.278688524590164,
+          "false_alarms_per_100_by_class": {
+            "bbps-0-1": 3.125,
+            "bbps-2-3": 0.0,
+            "cecum": 6.666666666666667,
+            "ileum": 0.0,
+            "retroflex-rectum": 3.7037037037037037
+          },
+          "normal_images_by_class": {
+            "bbps-0-1": 32,
+            "bbps-2-3": 32,
+            "cecum": 30,
+            "ileum": 1,
+            "retroflex-rectum": 27
+          },
+          "dice_by_polyp_size": {
+            "small (under 5%)": {
+              "images": 32,
+              "mean_dice": 0.8229509708528469
+            },
+            "medium (5-20%)": {
+              "images": 69,
+              "mean_dice": 0.9265159931117536
+            },
+            "large (over 20%)": {
+              "images": 40,
+              "mean_dice": 0.894837518617553
+            }
+          }
+        },
+        {
+          "threshold": 0.25,
+          "mean_dice": 0.886015522839451,
+          "false_alarms_per_100": 3.278688524590164,
+          "false_detections_per_100": 3.278688524590164,
+          "false_alarms_per_100_by_class": {
+            "bbps-0-1": 3.125,
+            "bbps-2-3": 0.0,
+            "cecum": 6.666666666666667,
+            "ileum": 0.0,
+            "retroflex-rectum": 3.7037037037037037
+          },
+          "normal_images_by_class": {
+            "bbps-0-1": 32,
+            "bbps-2-3": 32,
+            "cecum": 30,
+            "ileum": 1,
+            "retroflex-rectum": 27
+          },
+          "dice_by_polyp_size": {
+            "small (under 5%)": {
+              "images": 32,
+              "mean_dice": 0.7956863228492919
+            },
+            "medium (5-20%)": {
+              "images": 69,
+              "mean_dice": 0.9265159931117536
+            },
+            "large (over 20%)": {
+              "images": 40,
+              "mean_dice": 0.888415571611856
+            }
+          }
+        },
+        {
+          "threshold": 0.3,
+          "mean_dice": 0.8860139481059284,
+          "false_alarms_per_100": 2.459016393442623,
+          "false_detections_per_100": 2.459016393442623,
+          "false_alarms_per_100_by_class": {
+            "bbps-0-1": 3.125,
+            "bbps-2-3": 0.0,
+            "cecum": 6.666666666666667,
+            "ileum": 0.0,
+            "retroflex-rectum": 0.0
+          },
+          "normal_images_by_class": {
+            "bbps-0-1": 32,
+            "bbps-2-3": 32,
+            "cecum": 30,
+            "ileum": 1,
+            "retroflex-rectum": 27
+          },
+          "dice_by_polyp_size": {
+            "small (under 5%)": {
+              "images": 32,
+              "mean_dice": 0.7956863228492919
+            },
+            "medium (5-20%)": {
+              "images": 69,
+              "mean_dice": 0.9265159931117536
+            },
+            "large (over 20%)": {
+              "images": 40,
+              "mean_dice": 0.8884100206761886
+            }
+          }
+        },
+        {
+          "threshold": 0.35,
+          "mean_dice": 0.8860194062629687,
+          "false_alarms_per_100": 2.459016393442623,
+          "false_detections_per_100": 2.459016393442623,
+          "false_alarms_per_100_by_class": {
+            "bbps-0-1": 3.125,
+            "bbps-2-3": 0.0,
+            "cecum": 6.666666666666667,
+            "ileum": 0.0,
+            "retroflex-rectum": 0.0
+          },
+          "normal_images_by_class": {
+            "bbps-0-1": 32,
+            "bbps-2-3": 32,
+            "cecum": 30,
+            "ileum": 1,
+            "retroflex-rectum": 27
+          },
+          "dice_by_polyp_size": {
+            "small (under 5%)": {
+              "images": 32,
+              "mean_dice": 0.7957072287932021
+            },
+            "medium (5-20%)": {
+              "images": 69,
+              "mean_dice": 0.9265159931117536
+            },
+            "large (over 20%)": {
+              "images": 40,
+              "mean_dice": 0.888412535924628
+            }
+          }
+        },
+        {
+          "threshold": 0.4,
+          "mean_dice": 0.8611192902958577,
+          "false_alarms_per_100": 2.459016393442623,
+          "false_detections_per_100": 2.459016393442623,
+          "false_alarms_per_100_by_class": {
+            "bbps-0-1": 3.125,
+            "bbps-2-3": 0.0,
+            "cecum": 6.666666666666667,
+            "ileum": 0.0,
+            "retroflex-rectum": 0.0
+          },
+          "normal_images_by_class": {
+            "bbps-0-1": 32,
+            "bbps-2-3": 32,
+            "cecum": 30,
+            "ileum": 1,
+            "retroflex-rectum": 27
+          },
+          "dice_by_polyp_size": {
+            "small (under 5%)": {
+              "images": 32,
+              "mean_dice": 0.7109367420881837
+            },
+            "medium (5-20%)": {
+              "images": 69,
+              "mean_dice": 0.9279559226224652
+            },
+            "large (over 20%)": {
+              "images": 40,
+              "mean_dice": 0.8659721380985985
+            }
+          }
+        },
+        {
+          "threshold": 0.45,
+          "mean_dice": 0.8600703615428584,
+          "false_alarms_per_100": 1.639344262295082,
+          "false_detections_per_100": 1.639344262295082,
+          "false_alarms_per_100_by_class": {
+            "bbps-0-1": 3.125,
+            "bbps-2-3": 0.0,
+            "cecum": 3.3333333333333335,
+            "ileum": 0.0,
+            "retroflex-rectum": 0.0
+          },
+          "normal_images_by_class": {
+            "bbps-0-1": 32,
+            "bbps-2-3": 32,
+            "cecum": 30,
+            "ileum": 1,
+            "retroflex-rectum": 27
+          },
+          "dice_by_polyp_size": {
+            "small (under 5%)": {
+              "images": 32,
+              "mean_dice": 0.7109367420881837
+            },
+            "medium (5-20%)": {
+              "images": 69,
+              "mean_dice": 0.9279559226224652
+            },
+            "large (over 20%)": {
+              "images": 40,
+              "mean_dice": 0.8622746642442767
+            }
+          }
+        },
+        {
+          "threshold": 0.5,
+          "mean_dice": 0.8587368527592634,
+          "false_alarms_per_100": 1.639344262295082,
+          "false_detections_per_100": 1.639344262295082,
+          "false_alarms_per_100_by_class": {
+            "bbps-0-1": 3.125,
+            "bbps-2-3": 0.0,
+            "cecum": 3.3333333333333335,
+            "ileum": 0.0,
+            "retroflex-rectum": 0.0
+          },
+          "normal_images_by_class": {
+            "bbps-0-1": 32,
+            "bbps-2-3": 32,
+            "cecum": 30,
+            "ileum": 1,
+            "retroflex-rectum": 27
+          },
+          "dice_by_polyp_size": {
+            "small (under 5%)": {
+              "images": 32,
+              "mean_dice": 0.7267883400927079
+            },
+            "medium (5-20%)": {
+              "images": 69,
+              "mean_dice": 0.9279559226224652
+            },
+            "large (over 20%)": {
+              "images": 40,
+              "mean_dice": 0.8448927673784846
+            }
+          }
+        },
+        {
+          "threshold": 0.55,
+          "mean_dice": 0.8587368527592634,
+          "false_alarms_per_100": 1.639344262295082,
+          "false_detections_per_100": 1.639344262295082,
+          "false_alarms_per_100_by_class": {
+            "bbps-0-1": 3.125,
+            "bbps-2-3": 0.0,
+            "cecum": 3.3333333333333335,
+            "ileum": 0.0,
+            "retroflex-rectum": 0.0
+          },
+          "normal_images_by_class": {
+            "bbps-0-1": 32,
+            "bbps-2-3": 32,
+            "cecum": 30,
+            "ileum": 1,
+            "retroflex-rectum": 27
+          },
+          "dice_by_polyp_size": {
+            "small (under 5%)": {
+              "images": 32,
+              "mean_dice": 0.7267883400927079
+            },
+            "medium (5-20%)": {
+              "images": 69,
+              "mean_dice": 0.9279559226224652
+            },
+            "large (over 20%)": {
+              "images": 40,
+              "mean_dice": 0.8448927673784846
+            }
+          }
+        },
+        {
+          "threshold": 0.6,
+          "mean_dice": 0.8485546345259679,
+          "false_alarms_per_100": 1.639344262295082,
+          "false_detections_per_100": 1.639344262295082,
+          "false_alarms_per_100_by_class": {
+            "bbps-0-1": 3.125,
+            "bbps-2-3": 0.0,
+            "cecum": 3.3333333333333335,
+            "ileum": 0.0,
+            "retroflex-rectum": 0.0
+          },
+          "normal_images_by_class": {
+            "bbps-0-1": 32,
+            "bbps-2-3": 32,
+            "cecum": 30,
+            "ileum": 1,
+            "retroflex-rectum": 27
+          },
+          "dice_by_polyp_size": {
+            "small (under 5%)": {
+              "images": 32,
+              "mean_dice": 0.7030809996984743
+            },
+            "medium (5-20%)": {
+              "images": 69,
+              "mean_dice": 0.9279559226224652
+            },
+            "large (over 20%)": {
+              "images": 40,
+              "mean_dice": 0.8279663204215051
+            }
+          }
+        },
+        {
+          "threshold": 0.65,
+          "mean_dice": 0.8340181627373796,
+          "false_alarms_per_100": 1.639344262295082,
+          "false_detections_per_100": 1.639344262295082,
+          "false_alarms_per_100_by_class": {
+            "bbps-0-1": 3.125,
+            "bbps-2-3": 0.0,
+            "cecum": 3.3333333333333335,
+            "ileum": 0.0,
+            "retroflex-rectum": 0.0
+          },
+          "normal_images_by_class": {
+            "bbps-0-1": 32,
+            "bbps-2-3": 32,
+            "cecum": 30,
+            "ileum": 1,
+            "retroflex-rectum": 27
+          },
+          "dice_by_polyp_size": {
+            "small (under 5%)": {
+              "images": 32,
+              "mean_dice": 0.666219375718649
+            },
+            "medium (5-20%)": {
+              "images": 69,
+              "mean_dice": 0.9279559226224652
+            },
+            "large (over 20%)": {
+              "images": 40,
+              "mean_dice": 0.8062145565505914
+            }
+          }
+        },
+        {
+          "threshold": 0.7,
+          "mean_dice": 0.8026022903667783,
+          "false_alarms_per_100": 1.639344262295082,
+          "false_detections_per_100": 1.639344262295082,
+          "false_alarms_per_100_by_class": {
+            "bbps-0-1": 3.125,
+            "bbps-2-3": 0.0,
+            "cecum": 3.3333333333333335,
+            "ileum": 0.0,
+            "retroflex-rectum": 0.0
+          },
+          "normal_images_by_class": {
+            "bbps-0-1": 32,
+            "bbps-2-3": 32,
+            "cecum": 30,
+            "ileum": 1,
+            "retroflex-rectum": 27
+          },
+          "dice_by_polyp_size": {
+            "small (under 5%)": {
+              "images": 32,
+              "mean_dice": 0.6599268293513696
+            },
+            "medium (5-20%)": {
+              "images": 69,
+              "mean_dice": 0.8749766629217
+            },
+            "large (over 20%)": {
+              "images": 40,
+              "mean_dice": 0.7918968665218652
+            }
+          }
+        },
+        {
+          "threshold": 0.75,
+          "mean_dice": 0.7815361480433699,
+          "false_alarms_per_100": 0.819672131147541,
+          "false_detections_per_100": 0.819672131147541,
+          "false_alarms_per_100_by_class": {
+            "bbps-0-1": 0.0,
+            "bbps-2-3": 0.0,
+            "cecum": 3.3333333333333335,
+            "ileum": 0.0,
+            "retroflex-rectum": 0.0
+          },
+          "normal_images_by_class": {
+            "bbps-0-1": 32,
+            "bbps-2-3": 32,
+            "cecum": 30,
+            "ileum": 1,
+            "retroflex-rectum": 27
+          },
+          "dice_by_polyp_size": {
+            "small (under 5%)": {
+              "images": 32,
+              "mean_dice": 0.6599268293513696
+            },
+            "medium (5-20%)": {
+              "images": 69,
+              "mean_dice": 0.8415925151160685
+            },
+            "large (over 20%)": {
+              "images": 40,
+              "mean_dice": 0.7752263697965653
+            }
+          }
+        },
+        {
+          "threshold": 0.8,
+          "mean_dice": 0.6957221421650445,
+          "false_alarms_per_100": 0.819672131147541,
+          "false_detections_per_100": 0.819672131147541,
+          "false_alarms_per_100_by_class": {
+            "bbps-0-1": 0.0,
+            "bbps-2-3": 0.0,
+            "cecum": 3.3333333333333335,
+            "ileum": 0.0,
+            "retroflex-rectum": 0.0
+          },
+          "normal_images_by_class": {
+            "bbps-0-1": 32,
+            "bbps-2-3": 32,
+            "cecum": 30,
+            "ileum": 1,
+            "retroflex-rectum": 27
+          },
+          "dice_by_polyp_size": {
+            "small (under 5%)": {
+              "images": 32,
+              "mean_dice": 0.4419219090826445
+            },
+            "medium (5-20%)": {
+              "images": 69,
+              "mean_dice": 0.8026223919889282
+            },
+            "large (over 20%)": {
+              "images": 40,
+              "mean_dice": 0.7143593976847654
+            }
+          }
+        },
+        {
+          "threshold": 0.85,
+          "mean_dice": 0.5786170105700711,
+          "false_alarms_per_100": 0.0,
+          "false_detections_per_100": 0.0,
+          "false_alarms_per_100_by_class": {
+            "bbps-0-1": 0.0,
+            "bbps-2-3": 0.0,
+            "cecum": 0.0,
+            "ileum": 0.0,
+            "retroflex-rectum": 0.0
+          },
+          "normal_images_by_class": {
+            "bbps-0-1": 32,
+            "bbps-2-3": 32,
+            "cecum": 30,
+            "ileum": 1,
+            "retroflex-rectum": 27
+          },
+          "dice_by_polyp_size": {
+            "small (under 5%)": {
+              "images": 32,
+              "mean_dice": 0.3275236239203373
+            },
+            "medium (5-20%)": {
+              "images": 69,
+              "mean_dice": 0.6942663411682712
+            },
+            "large (over 20%)": {
+              "images": 40,
+              "mean_dice": 0.5799966246079631
+            }
+          }
+        },
+        {
+          "threshold": 0.9,
+          "mean_dice": 0.34500794486700176,
+          "false_alarms_per_100": 0.0,
+          "false_detections_per_100": 0.0,
+          "false_alarms_per_100_by_class": {
+            "bbps-0-1": 0.0,
+            "bbps-2-3": 0.0,
+            "cecum": 0.0,
+            "ileum": 0.0,
+            "retroflex-rectum": 0.0
+          },
+          "normal_images_by_class": {
+            "bbps-0-1": 32,
+            "bbps-2-3": 32,
+            "cecum": 30,
+            "ileum": 1,
+            "retroflex-rectum": 27
+          },
+          "dice_by_polyp_size": {
+            "small (under 5%)": {
+              "images": 32,
+              "mean_dice": 0.09025451138634151
+            },
+            "medium (5-20%)": {
+              "images": 69,
+              "mean_dice": 0.45125082052837323
+            },
+            "large (over 20%)": {
+              "images": 40,
+              "mean_dice": 0.36554173113566424
+            }
+          }
+        },
+        {
+          "threshold": 0.95,
+          "mean_dice": 0.0,
+          "false_alarms_per_100": 0.0,
+          "false_detections_per_100": 0.0,
+          "false_alarms_per_100_by_class": {
+            "bbps-0-1": 0.0,
+            "bbps-2-3": 0.0,
+            "cecum": 0.0,
+            "ileum": 0.0,
+            "retroflex-rectum": 0.0
+          },
+          "normal_images_by_class": {
+            "bbps-0-1": 32,
+            "bbps-2-3": 32,
+            "cecum": 30,
+            "ileum": 1,
+            "retroflex-rectum": 27
+          },
+          "dice_by_polyp_size": {
+            "small (under 5%)": {
+              "images": 32,
+              "mean_dice": 0.0
+            },
+            "medium (5-20%)": {
+              "images": 69,
+              "mean_dice": 0.0
+            },
+            "large (over 20%)": {
+              "images": 40,
+              "mean_dice": 0.0
+            }
+          }
+        }
+      ]
+    }
+  },
+  "training_metrics": {
+    "epochs_run": 100,
+    "best_epoch_row": {
+      "epoch": 100.0,
+      "time": 1418.81,
+      "train/box_loss": 0.60013,
+      "train/seg_loss": 0.96288,
+      "train/cls_loss": 0.49629,
+      "train/dfl_loss": 1.08026,
+      "train/sem_loss": 0.0,
+      "metrics/precision(B)": 0.89646,
+      "metrics/recall(B)": 0.92351,
+      "metrics/mAP50(B)": 0.94705,
+      "metrics/mAP50-95(B)": 0.78192,
+      "metrics/precision(M)": 0.9425,
+      "metrics/recall(M)": 0.9,
+      "metrics/mAP50(M)": 0.94897,
+      "metrics/mAP50-95(M)": 0.80019,
+      "val/box_loss": 0.51117,
+      "val/seg_loss": 0.75143,
+      "val/cls_loss": 1.54403,
+      "val/dfl_loss": 0.88075,
+      "val/sem_loss": 0.0,
+      "lr/pg0": 3.98e-05,
+      "lr/pg1": 3.98e-05,
+      "lr/pg2": 3.98e-05
+    },
+    "last_epoch_row": {
+      "epoch": 100.0,
+      "time": 1418.81,
+      "train/box_loss": 0.60013,
+      "train/seg_loss": 0.96288,
+      "train/cls_loss": 0.49629,
+      "train/dfl_loss": 1.08026,
+      "train/sem_loss": 0.0,
+      "metrics/precision(B)": 0.89646,
+      "metrics/recall(B)": 0.92351,
+      "metrics/mAP50(B)": 0.94705,
+      "metrics/mAP50-95(B)": 0.78192,
+      "metrics/precision(M)": 0.9425,
+      "metrics/recall(M)": 0.9,
+      "metrics/mAP50(M)": 0.94897,
+      "metrics/mAP50-95(M)": 0.80019,
+      "val/box_loss": 0.51117,
+      "val/seg_loss": 0.75143,
+      "val/cls_loss": 1.54403,
+      "val/dfl_loss": 0.88075,
+      "val/sem_loss": 0.0,
+      "lr/pg0": 3.98e-05,
+      "lr/pg1": 3.98e-05,
+      "lr/pg2": 3.98e-05
+    }
+  },
+  "training_cut_short": false,
+  "training_status": {
+    "cut_short": false,
+    "epochs_completed": 100,
+    "epochs_planned": 100,
+    "epoch_seconds": [
+      26.74141025543213,
+      14.627824544906616,
+      14.229196786880493,
+      14.132981061935425,
+      14.169837474822998,
+      14.395650386810303,
+      14.252786874771118,
+      14.18334174156189,
+      14.342087268829346,
+      14.212146759033203,
+      14.198001861572266,
+      14.176118612289429,
+      14.16332721710205,
+      14.079375505447388,
+      14.142894983291626,
+      14.4507474899292,
+      14.064298868179321,
+      14.072078227996826,
+      14.104735612869263,
+      14.109676361083984,
+      14.17136836051941,
+      14.178117752075195,
+      14.083985805511475,
+      14.228112936019897,
+      14.147628784179688,
+      14.157029151916504,
+      14.225102424621582,
+      14.10195541381836,
+      14.181319236755371,
+      14.093001127243042,
+      14.219988584518433,
+      14.062005519866943,
+      14.027720928192139,
+      14.118483543395996,
+      14.227670431137085,
+      14.065614700317383,
+      14.004101514816284,
+      14.100763320922852,
+      14.156752347946167,
+      14.108272075653076,
+      14.110172033309937,
+      14.137404203414917,
+      14.140274047851562,
+      14.104146957397461,
+      14.170539140701294,
+      14.539294719696045,
+      14.17137861251831,
+      14.192137479782104,
+      14.007740259170532,
+      14.237555742263794,
+      14.168981790542603,
+      14.263283252716064,
+      14.125290632247925,
+      13.978537321090698,
+      14.121560335159302,
+      14.107152938842773,
+      14.043020963668823,
+      14.16820478439331,
+      13.97454833984375,
+      14.213094711303711,
+      14.032479524612427,
+      14.111035108566284,
+      14.033839464187622,
+      14.051286458969116,
+      14.19463586807251,
+      14.000184297561646,
+      14.178958654403687,
+      14.177203893661499,
+      14.224706172943115,
+      13.978275537490845,
+      13.885789394378662,
+      13.99022889137268,
+      14.212888717651367,
+      14.195581436157227,
+      14.025991201400757,
+      14.187952518463135,
+      14.02154016494751,
+      14.111522436141968,
+      13.892524242401123,
+      14.05570101737976,
+      14.028148412704468,
+      14.213886499404907,
+      14.001559495925903,
+      14.155969142913818,
+      14.080943584442139,
+      13.988844156265259,
+      14.142050504684448,
+      14.147966384887695,
+      14.008810997009277,
+      14.002377986907959,
+      14.993887662887573,
+      13.28349781036377,
+      13.251392841339111,
+      13.249683141708374,
+      13.249793529510498,
+      13.278021097183228,
+      13.209987878799438,
+      13.32137393951416,
+      13.298088073730469,
+      13.381528377532959
+    ]
+  },
+  "export_check": {
+    "onnx_640": {
+      "images": 8,
+      "images_with_detections": 4,
+      "min_mask_dice": 1.0,
+      "images_with_different_detection_count": 0,
+      "max_confidence_difference": 1.1920928955078125e-07,
+      "ok": true
+    },
+    "openvino_640": {
+      "images": 8,
+      "images_with_detections": 4,
+      "min_mask_dice": 1.0,
+      "images_with_different_detection_count": 0,
+      "max_confidence_difference": 5.960464477539063e-08,
+      "ok": true
+    },
+    "onnx_416": {
+      "images": 8,
+      "images_with_detections": 4,
+      "min_mask_dice": 1.0,
+      "images_with_different_detection_count": 0,
+      "max_confidence_difference": 1.1920928955078125e-07,
+      "ok": true
+    },
+    "openvino_416": {
+      "images": 8,
+      "images_with_detections": 4,
+      "min_mask_dice": 1.0,
+      "images_with_different_detection_count": 0,
+      "max_confidence_difference": 1.7881393432617188e-07,
+      "ok": true
+    }
+  },
+  "dataset": {
+    "counts": {
+      "train": {
+        "bbps-0-1": 158,
+        "bbps-2-3": 153,
+        "cecum": 154,
+        "ileum": 4,
+        "retroflex-rectum": 136,
+        "polyp": 655
+      },
+      "val": {
+        "bbps-0-1": 32,
+        "bbps-2-3": 32,
+        "cecum": 30,
+        "ileum": 1,
+        "retroflex-rectum": 27,
+        "polyp": 141
+      }
+    },
+    "fingerprint": "e5864df9a94fa097dfb98fe212130b2f52a82b34c2b551d1fd2fdcdab5b8266b"
+  },
+  "seed": 2026,
+  "versions": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "cuda": "13.0",
+    "gpu": "Tesla T4",
+    "ultralytics": "8.4.260",
+    "openvino": "2026.5.1",
+    "onnxruntime": "1.32.0",
+    "onnx": "1.24.0",
+    "onnxslim": "0.1.101",
+    "numpy": "2.1.3"
+  },
+  "limits": "No patient IDs: splits are not by patient. Not measured on any test data. Not clinically validated."
+}

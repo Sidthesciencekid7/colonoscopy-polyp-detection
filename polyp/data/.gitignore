@@ -1,0 +1,19 @@
+# Track code and split lists only. Images (raw and prepared) never go into git.
+!.gitignore
+!splits/
+!splits/*
+!demo_excluded.txt
+!CITATIONS.txt
+raw/
+processed/
+kaggle/
+previews/
+.venv/
+__pycache__/
+*.jpg
+*.jpeg
+*.png
+*.tif
+*.tiff
+*.bmp
+*.zip

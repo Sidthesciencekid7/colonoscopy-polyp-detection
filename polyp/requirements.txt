@@ -1,0 +1,12 @@
+shiny==1.11.0
+opencv-python==5.1.0.95
+numpy==2.5.5
+pandas==3.1.2  # needed by Shiny render.data_frame
+# Real analysis. torch (CPU) comes in with ultralytics. Ultralytics is AGPL-3.0.
+ultralytics==8.4.260
+openvino==2026.5.1
+onnxruntime==1.32.0
+lap==0.5.14  # needed by ByteTrack
+# Only to make the stand-in export used in testing: onnx==1.24.0 onnxslim==0.1.101
+# Tests only: pytest==9.2.0
+# ffmpeg (with libx264) is also required; it is a system program, not a pip package.

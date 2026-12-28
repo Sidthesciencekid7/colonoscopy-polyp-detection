@@ -1,0 +1,84 @@
+# Images left out of every split by eye: a "normal" image must show no raised lesion.
+# Reviewed: all 391 HyperKvasir retroflex-rectum images, once, by an AI assistant (not a clinician).
+# Format: image ID, tab, reason.
+hyper_retroflex-rectum_0763e8c8-f0b0-4ed4-b383-90055f825162	several nodules or nodular raised tissue
+hyper_retroflex-rectum_0d8a5314-1dc0-4bb5-b0ac-8f790b5f4ff8	larger raised lesion or bulge
+hyper_retroflex-rectum_0e40c77f-e520-4a16-82b5-77cb0327fab6	larger raised lesion or bulge
+hyper_retroflex-rectum_0eb26254-6d67-4a38-ab04-c8e79db28cfb	raised nodule, papilla or tag near the scope or anal margin
+hyper_retroflex-rectum_11d21359-4520-4c27-b6e9-0197662494c3	larger raised lesion or bulge
+hyper_retroflex-rectum_1d36dca4-51dd-4111-a52f-f545fd113966	raised nodule, papilla or tag near the scope or anal margin
+hyper_retroflex-rectum_1e8c5eed-f8e1-4551-8240-fa47b294d173	raised nodule, papilla or tag near the scope or anal margin
+hyper_retroflex-rectum_21b6bf87-d174-40af-825a-100eddcb1a49	raised pale or yellow focus, cannot rule out a lesion
+hyper_retroflex-rectum_21fa8f7c-6247-4791-a17e-fbbe81bc4987	several nodules or nodular raised tissue
+hyper_retroflex-rectum_2a70b087-ee78-4a4a-a223-af627af49b82	raised nodule, papilla or tag near the scope or anal margin
+hyper_retroflex-rectum_2b29d3d4-132c-4fb7-9fd8-12a0411e29f7	raised nodule, papilla or tag near the scope or anal margin
+hyper_retroflex-rectum_329ca611-07fd-49d7-b86f-ac28aa358a7d	several nodules or nodular raised tissue
+hyper_retroflex-rectum_35b4a55e-3b35-476f-93d7-82b4ff7f63f4	raised nodule, papilla or tag near the scope or anal margin
+hyper_retroflex-rectum_36f7e169-818a-4be2-a08e-13a1022ba3fb	raised nodule, papilla or tag near the scope or anal margin
+hyper_retroflex-rectum_38a43db7-ec34-4a61-a822-eb72f84dfffd	raised nodule, papilla or tag near the scope or anal margin
+hyper_retroflex-rectum_3b4c253e-89eb-4d8f-bc31-093d675f18ff	raised nodule, papilla or tag near the scope or anal margin
+hyper_retroflex-rectum_3ea28485-9112-4d95-937b-948fe06fad9c	several nodules or nodular raised tissue
+hyper_retroflex-rectum_3f535921-b82d-4e69-97ef-390c47a9c8a1	raised nodule, papilla or tag near the scope or anal margin
+hyper_retroflex-rectum_49f6d20c-4ec2-4a35-851b-1289c47ddbdc	raised nodule, papilla or tag near the scope or anal margin
+hyper_retroflex-rectum_4b6dbbee-8d2f-4173-8ebe-faeaeffb086a	raised nodule, papilla or tag near the scope or anal margin
+hyper_retroflex-rectum_4f2ba8cf-3c10-483e-bdf6-b385f3c92bb3	raised nodule, papilla or tag near the scope or anal margin
+hyper_retroflex-rectum_5142b571-4439-4841-af47-642e7bb37d28	raised nodule, papilla or tag near the scope or anal margin
+hyper_retroflex-rectum_554e73af-3456-46aa-b4db-d9048cf26044	larger raised lesion or bulge
+hyper_retroflex-rectum_55f220a3-208f-4b59-9449-a6fd9c0ce257	raised nodule, papilla or tag near the scope or anal margin
+hyper_retroflex-rectum_5be959d8-082c-4d0d-aea6-4661f350fb66	raised nodule, papilla or tag near the scope or anal margin
+hyper_retroflex-rectum_618810d5-2c61-408c-b07f-b0b6e2cd3aba	raised nodule, papilla or tag near the scope or anal margin
+hyper_retroflex-rectum_61c10206-4d85-4f01-9da7-74fc1cb4a7a9	several nodules or nodular raised tissue
+hyper_retroflex-rectum_62ce1ac9-89cd-4871-a6fd-d8d204c931a6	several nodules or nodular raised tissue
+hyper_retroflex-rectum_6427ab9b-ab14-4913-a8be-5bda65aee0dc	several nodules or nodular raised tissue
+hyper_retroflex-rectum_654418dc-05dc-42bf-bff1-6035b4a39894	raised nodule, papilla or tag near the scope or anal margin
+hyper_retroflex-rectum_69af3626-142f-422a-8e39-6f0987682b29	raised nodule, papilla or tag near the scope or anal margin
+hyper_retroflex-rectum_6b967697-cdb3-4a74-a7e2-20f50221a0e0	larger raised lesion or bulge
+hyper_retroflex-rectum_6be083f9-3a71-4f5d-9a85-918478d66832	several nodules or nodular raised tissue
+hyper_retroflex-rectum_6d0531ce-c5e8-4572-ad96-6c6426f55370	raised nodule, papilla or tag near the scope or anal margin
+hyper_retroflex-rectum_733660b3-9836-47b1-9389-b06b4112f970	several nodules or nodular raised tissue
+hyper_retroflex-rectum_738fbdaa-ce2d-466e-b525-a6449ba4aa41	raised nodule, papilla or tag near the scope or anal margin
+hyper_retroflex-rectum_7415479b-e181-451a-a970-d251a8c66111	raised nodule, papilla or tag near the scope or anal margin
+hyper_retroflex-rectum_7be090b5-e261-4b24-ba38-cb2082a3bc7f	raised pale or yellow focus, cannot rule out a lesion
+hyper_retroflex-rectum_810dafd4-5446-45eb-85e2-77052442b895	raised nodule, papilla or tag near the scope or anal margin
+hyper_retroflex-rectum_8a7a2a6e-a1e8-4495-81cc-d7aee01a0c5a	larger raised lesion or bulge
+hyper_retroflex-rectum_91a395c3-92d3-4d53-9d4d-66f6e684e0f6	raised nodule, papilla or tag near the scope or anal margin
+hyper_retroflex-rectum_929cd471-1f0e-475d-8c14-4feecdf65e1c	several nodules or nodular raised tissue
+hyper_retroflex-rectum_945df440-254d-41a0-85f7-e02340229558	several nodules or nodular raised tissue
+hyper_retroflex-rectum_997a5782-4641-4e7b-95f9-160afd633720	larger raised lesion or bulge
+hyper_retroflex-rectum_9ae340b5-8456-42cb-8613-bc86ce5e4be5	larger raised lesion or bulge
+hyper_retroflex-rectum_9deebb10-39c2-49c6-988a-06520f01d664	raised nodule, papilla or tag near the scope or anal margin
+hyper_retroflex-rectum_a61bbc00-2b8b-4121-aca7-df077f34c3fd	raised nodule, papilla or tag near the scope or anal margin
+hyper_retroflex-rectum_a7133eb6-b6f7-49f6-9c23-05bd6fa6e0e7	several nodules or nodular raised tissue
+hyper_retroflex-rectum_ab0eef97-2217-46ea-a3b5-7048929d81c2	larger raised lesion or bulge
+hyper_retroflex-rectum_ac7dbc89-6ab9-4558-b277-ca505bb77b5a	raised nodule, papilla or tag near the scope or anal margin
+hyper_retroflex-rectum_ad1461cf-4b01-4142-843b-752df394c7ca	raised nodule, papilla or tag near the scope or anal margin
+hyper_retroflex-rectum_b1da297d-45e5-45c3-926c-30c4967f0db7	raised nodule, papilla or tag near the scope or anal margin
+hyper_retroflex-rectum_b8092e99-a399-4f9e-bf63-b0e9f4e0a423	raised nodule, papilla or tag near the scope or anal margin
+hyper_retroflex-rectum_bfa8532f-14a1-47c4-ad91-303451f02104	raised nodule, papilla or tag near the scope or anal margin
+hyper_retroflex-rectum_c41a57c0-69ec-4c26-91c9-90b7f65afd1e	several nodules or nodular raised tissue
+hyper_retroflex-rectum_c7b958aa-bd66-4a30-b68d-ab4eb4597a5c	several nodules or nodular raised tissue
+hyper_retroflex-rectum_c9bc176c-aff5-4441-a8f1-6d42948afcf9	raised nodule, papilla or tag near the scope or anal margin
+hyper_retroflex-rectum_ccb7548c-1797-42b7-8b20-6e23b4497f2c	raised nodule, papilla or tag near the scope or anal margin
+hyper_retroflex-rectum_cd39fe84-dcb0-439d-a9bd-307383b8772a	raised nodule, papilla or tag near the scope or anal margin
+hyper_retroflex-rectum_d25524d2-a88e-4c33-adb1-b1c49783c9c4	several nodules or nodular raised tissue
+hyper_retroflex-rectum_d8aeaf55-e734-49f5-b175-34fa747fa455	several nodules or nodular raised tissue
+hyper_retroflex-rectum_d9e45d31-6ebb-4031-8c27-9e80b8c82ca1	several nodules or nodular raised tissue
+hyper_retroflex-rectum_db36ee31-0aa4-417e-8d06-e76c9dde938e	raised nodule, papilla or tag near the scope or anal margin
+hyper_retroflex-rectum_dbd466bd-3581-4730-8ef4-58a712272668	raised nodule, papilla or tag near the scope or anal margin
+hyper_retroflex-rectum_dbd96cb2-7374-4f9b-9c16-34546e251b3a	raised nodule, papilla or tag near the scope or anal margin
+hyper_retroflex-rectum_e161f5d1-a252-46a0-bf5f-7b54f4100c1a	raised nodule, papilla or tag near the scope or anal margin
+hyper_retroflex-rectum_e4102eb5-18d0-45ed-be37-d9965062b1ed	larger raised lesion or bulge
+hyper_retroflex-rectum_e424365d-e762-4b8e-b13d-10a5e9554e75	several nodules or nodular raised tissue
+hyper_retroflex-rectum_e4501edf-094d-424a-9ec4-daeed21d0d06	several nodules or nodular raised tissue
+hyper_retroflex-rectum_e4ffed7f-da4d-4816-9084-64e7a259574b	several nodules or nodular raised tissue
+hyper_retroflex-rectum_e7cc167d-942b-46ce-acde-95ad7cd52f82	raised nodule, papilla or tag near the scope or anal margin
+hyper_retroflex-rectum_e9dbc2be-5d49-4276-8dc6-6e8abfb391a9	raised nodule, papilla or tag near the scope or anal margin
+hyper_retroflex-rectum_eab07e62-f1c9-425e-864f-a9cf92f3f839	raised nodule, papilla or tag near the scope or anal margin
+hyper_retroflex-rectum_eb7531cb-ff39-411b-9b71-94453a680a2c	raised nodule, papilla or tag near the scope or anal margin
+hyper_retroflex-rectum_ec3d3d13-d143-490b-9632-8d164464edff	raised nodule, papilla or tag near the scope or anal margin
+hyper_retroflex-rectum_ee54f216-3889-482d-a76e-0276c3de630a	several nodules or nodular raised tissue
+hyper_retroflex-rectum_eecbdc50-95c7-4255-8e7a-b144104d24aa	raised nodule, papilla or tag near the scope or anal margin
+hyper_retroflex-rectum_faf216af-472c-4e3c-9302-cb2a9c96ae47	raised nodule, papilla or tag near the scope or anal margin
+hyper_retroflex-rectum_fc076c7d-6a55-476a-8a08-ff733a5b126b	several nodules or nodular raised tissue
+hyper_retroflex-rectum_fd463f24-3bfa-47e4-b7ac-5a20a530313e	raised nodule, papilla or tag near the scope or anal margin
+hyper_retroflex-rectum_ff7663f6-aa72-4ef1-a671-1056163e69e4	raised nodule, papilla or tag near the scope or anal margin

@@ -1,0 +1,29 @@
+# Images matching a demo clip, left out of every split.
+# Written by prepare.py --clips. Format: image ID, then clip:measure.
+# checked hyperkvasir ef7411f37ca50700c4ce450558b9bcf8e60846a777ee7676263ceeffa05e5e42
+# checked kvasir 857667292963b398b5794b9d36ba1597603922204e65e68396991154d7090cf9
+hyper_bbps-0-1_04d222fe-adfe-4e07-930e-9b669ffc5c79 4_poor_prep:features
+hyper_bbps-0-1_06552e2c-5fff-4388-af20-787eb0495767 4_poor_prep:features
+hyper_bbps-0-1_081b3e45-5cfa-40ee-9a3d-9cf494f1c397 4_poor_prep:features
+hyper_bbps-0-1_1926db56-c596-4724-8f75-1ce371ab1e84 4_poor_prep:features
+hyper_bbps-0-1_194782b3-a316-4c51-af38-de57312db96c 4_poor_prep:features
+hyper_bbps-0-1_1e2796bd-4d8c-45b9-a5fd-6af73779d41e 4_poor_prep:features
+hyper_bbps-0-1_1f0ae70f-5b21-4d09-af8a-978c5cf7a48a 4_poor_prep:features,4_poor_prep:hash
+hyper_bbps-0-1_1f612583-9d69-4665-8945-a0558955a789 4_poor_prep:features
+hyper_bbps-0-1_21befe3a-d02d-4301-a5f8-b3ba479bb853 4_poor_prep:features,4_poor_prep:hash
+hyper_bbps-0-1_24b18d22-6013-4fe0-b7fa-7d46817618bd 4_poor_prep:features
+hyper_bbps-0-1_2894d2fc-00f6-48cc-9d51-e392acb7289d 4_poor_prep:features
+hyper_bbps-0-1_55244dba-8dd0-4ec0-95c6-c18230cc0bb3 4_poor_prep:features
+hyper_bbps-0-1_6670bac6-58ab-4bd6-9bd1-d51b958892db 4_poor_prep:features,4_poor_prep:hash
+hyper_bbps-0-1_73da3430-d2ea-4b52-b5fb-1b5809c72749 4_poor_prep:features,4_poor_prep:hash
+hyper_bbps-0-1_7610632c-c16a-486c-b477-c6b5b0e128b8 4_poor_prep:features
+hyper_bbps-0-1_88770f9f-003f-4cf8-9cfe-ecc45165c5e7 4_poor_prep:features
+hyper_bbps-0-1_a7e8730f-1a59-4b91-93f0-b301936193cc 4_poor_prep:features
+hyper_bbps-0-1_be4dff9c-3f5d-40c2-8628-ee83c597b653 4_poor_prep:features
+hyper_bbps-0-1_d470a9cb-0e51-4432-adff-51c294b3118a 4_poor_prep:features
+hyper_bbps-0-1_de93d43b-62fd-4b20-b348-dd3803482ffe 4_poor_prep:features
+hyper_bbps-0-1_e3057ca2-7b7b-4498-a5c8-c5e06ddb506b 4_poor_prep:features
+hyper_bbps-0-1_e92dd20e-e394-4e46-a4bb-ebffd372884d 4_poor_prep:features
+hyper_bbps-0-1_f2597970-6cbb-4cf5-9829-4e2e203d0d36 4_poor_prep:features
+hyper_bbps-0-1_fb6895b8-0a58-4be2-9aa3-1b51c34e60de 4_poor_prep:features
+hyper_bbps-0-1_fc8e5686-f613-4dcd-95d6-2d9c2303d1cb 4_poor_prep:features

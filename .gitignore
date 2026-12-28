@@ -1,0 +1,35 @@
+# Virtual environments
+.venv/
+venv/
+
+# Run outputs (contain video frames)
+polyp/outputs/
+
+# Model weights and exports. Only the released model in polyp/models is allowed in.
+polyp/models/*
+polyp/models_416/
+
+# Training logs unzipped from the Kaggle model package
+polyp/training/results.csv
+polyp/training/args.yaml
+*.pt
+*.onnx
+*_openvino_model/
+!polyp/models/best.pt
+!polyp/models/best.onnx
+!polyp/models/best_openvino_model/
+!polyp/models/model_info.json
+!polyp/models/MODEL_CARD.md
+
+# Datasets
+polyp/data/*
+!polyp/data/*.py
+# split lists
+!polyp/data/*.txt
+datasets/
+
+# Caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
